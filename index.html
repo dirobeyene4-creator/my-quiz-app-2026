@@ -1,1 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quizzy — Test Your Knowledge</title>
+
+    <!-- App & PWA metadata -->
+    <meta name="description" content="A fun quiz game powered by Google Sheets questions and a live leaderboard." />
+    <meta name="author" content="Lovable" />
+    <meta name="theme-color" content="#88D1F4" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Quizzy" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+    <!-- Open Graph & Social sharing -->
+    <meta property="og:title" content="Quizzy — Test Your Knowledge" />
+    <meta property="og:description" content="A fun quiz game with a live leaderboard." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@Lovable" />
+
+    <!-- Icons & Manifest -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Fonts & Styles -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500&family=Rubik:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="min-h-screen bg-sky-gradient px-3 py-6 sm:px-4 sm:py-10">
+      <div class="mx-auto max-w-xl">
+        <h1 class="font-display text-center text-3xl font-bold sm:text-4xl text-foreground">
+          Quizzy<span class="text-accent-foreground">?</span>
+        </h1>
+
+        <section class="quiz-card mt-6 sm:mt-8">
+          <div class="text-center">
+            <p class="font-display text-sm font-bold">Main menu</p>
+            <div class="mt-4 grid gap-3 sm:grid-cols-2">
+              <button class="menu-btn">
+                <span class="text-3xl" aria-hidden="true">▶</span>
+                <span>Play quiz</span>
+                <small>All 1330 questions</small>
+              </button>
+              <button class="menu-btn">
+                <span class="text-3xl" aria-hidden="true">🗂</span>
+                <span>Categories</span>
+                <small>37 topics</small>
+              </button>
+              <button class="menu-btn">
+                <span class="text-3xl" aria-hidden="true">🏆</span>
+                <span>Leaderboard</span>
+                <small>Top 10 players</small>
+              </button>
+              <button class="menu-btn">
+                <span class="text-3xl" aria-hidden="true">❓</span>
+                <span>How to play</span>
+                <small>Rules &amp; timer</small>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <p class="mt-6 text-center">
+          <a class="text-xs underline text-muted-foreground" href="/admin">Admin</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- Client scripts & hydration bundle -->
+    <script type="module" src="/client-entry.js"></script>
+  </body>
+</html>
 
